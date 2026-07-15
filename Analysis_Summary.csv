@@ -1,0 +1,11 @@
+Metric,Value
+Total Respondents,150
+Features After Preprocessing,20
+Adoption Ready (%),44.0%
+Logistic Regression Accuracy,60.0%
+Random Forest Accuracy,53.3%
+Best Model AUC-ROC,0.670
+Primary Barrier,Culture
+Top Data Source,IoT
+Preferred Analytics Type (Inventory),Prescriptive
+Preferred Analytics Type (Routing),Prescriptive

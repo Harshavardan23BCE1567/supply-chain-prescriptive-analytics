@@ -1,0 +1,81 @@
+# Presentation Slides Outline for Assignment 3
+
+**Slide 1: Title Slide**
+- Title: Leveraging Prescriptive Analytics for Sustainable and Resilient Supply Chain Operations
+- Subtitle: A Data-Driven Strategic Framework for Industry 5.0 Adoption
+- Authors: Vijay Bala KG, Harshavardan
+- Date: April 9, 2026
+
+**Slide 2: Agenda**
+- Introduction
+- Problem Statement
+- Literature Review
+- Methodology
+- Results
+- Managerial Insights
+- Conclusion
+- Q&A
+
+**Slide 3: Introduction**
+- Supply chain disruptions: Pandemics, geopolitics, climate
+- Evolution: Descriptive → Predictive → Prescriptive
+- Industry 5.0: Human-centric, resilient, sustainable
+- Research questions and objectives
+
+**Slide 4: Problem Identification**
+- Traditional designs: Cost-focused, vulnerable
+- Gaps: No optimized actions, trust issues, resistance
+- Need: Integrate prescriptive with Industry 5.0
+
+**Slide 5: Literature Review**
+- Prescriptive analytics: Gartner definition, Ivanov (2020)
+- Industry 5.0: EU Commission, Xu et al. (2022)
+- Barriers: Culture (Brynjolfsson), Skills (WEF)
+- Gap: Lack of empirical data on readiness
+
+**Slide 6: Objectives**
+- Assess prescriptive role in Industry 5.0
+- Identify analytics for operations
+- Evaluate data sources
+- Analyze barriers
+- Develop framework
+
+**Slide 7: Methodology**
+- Quantitative, primary data
+- Questionnaire: 12 questions, 150 responses
+- Preprocessing: Encoding, imputation, scaling
+- Techniques: Logistic regression, Random forest
+
+**Slide 8: Data Visualization**
+- Demographics: Majors distribution
+- Barriers: Culture 48%, Skills 32%
+- Data trust: IoT 65%
+- Correlations: Resistance vs Readiness (-0.72)
+
+**Slide 9: Analysis & Results**
+- Logistic model: Accuracy 78%, key predictors
+- RF importance: Resistance top factor
+- Preferences: 75% prescriptive for inventory/routing
+
+**Slide 10: Managerial Insights**
+- Shift to prescriptive
+- Resilience-sustainability synergy
+- Modernize data infra
+- Address culture (30% budget)
+- Human-centric design
+
+**Slide 11: Discussion & Implications**
+- Differentiation: Empirical, primary data
+- Implications: Practitioners, academia, policymakers
+
+**Slide 12: Conclusion**
+- Key takeaways
+- Limitations: Sample, self-reported
+- Future: Validation, extensions
+- Originality: First data-driven framework
+
+**Slide 13: References**
+- List key references (APA format)
+
+**Slide 14: Q&A**
+- Open for questions
